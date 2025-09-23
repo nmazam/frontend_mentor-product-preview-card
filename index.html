@@ -1,31 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <!--Archivos CSS-->
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/main.css">
   
   <title>Frontend Mentor | Product preview card component</title>
 
 </head>
 <body>
 
-  Perfume
+  <main class="container__card">
 
-  Gabrielle Essence Eau De Parfum
+    <picture class="container__card-img">
+        <source srcset="./images/image-product-desktop.jpg" media="(min-width: 600px)">
+        <img src="./images/image-product-mobile.jpg" class="card-img" aria-label="Perfume Gabrielle Essence Eau De Parfum">
+    </picture>
+   
+    <section class="container__card-descripcion">
+      <p class="descripcion-subtitulo">Perfume</p>
+      <h1 class="descripcion-titulo">Gabrielle Essence Eau De Parfum</h1>
+      <p class="descripcion-detalle">A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.</p>
+      <article class="container__descripcion-precio">
+        <span class="precio-actual">$149.99</span>
+        <span class="precio-anterior">$169.99</span>
+      </article>
+      <button class="button"><img src="./images/icon-cart.svg" class="icono-card" alt="">Add to Cart</button>
+      <!-- <a href="#" class="button"><img src="./images/icon-cart.svg" class="icono-card" alt="">Add to Cart</a> -->
+    </section>
 
-  A floral, solar and voluptuous interpretation composed by Olivier Polge, 
-  Perfumer-Creator for the House of CHANEL.
+  </main>
 
-  $149.99
-  $169.99
-
-  Add to Cart
   
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+
+  
+
+  
+
+  
+  
+
+  
+  
 </body>
 </html>
